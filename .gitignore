@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+outputs/*
+!outputs/.gitkeep
+quick_validate_standard.py
+quick_validation.*.log
+quick_validation.pid
+diagnostics/
